@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <link rel="stylesheet" href="css/style.css" />
+
+  <title>Açaí Prime</title>
+
+  <style>
+    html{
+      scroll-behavior: smooth;
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="cabecalho" id="home">
+    <h1>Açaí Prime</h1>
+    <p>Qualidade que você sente no primeiro sabor.</p>
+  </header>
+
+  <!-- MENU -->
+  <nav class="navbar">
+
+    <!-- BOTÃO MOBILE -->
+    <button class="menu-toggle" id="mobile-menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <!-- LINKS -->
+    <ul class="nav-list" id="nav-list">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+
+  </nav>
+
+  <!-- QUEM SOMOS -->
+  <section class="apresentacao" id="sobre">
+
+    <h2>Quem Somos</h2>
+
+    <p>
+      Somos apaixonados por transformar momentos simples em experiências deliciosas.
+      Nossa loja nasceu com o objetivo de oferecer um açaí de alta qualidade,
+      preparado com carinho, sabor e aquele toque especial que faz toda a diferença.
+
+      Mais do que vender açaí, queremos proporcionar aos nossos clientes momentos
+      de refrescância, energia e felicidade em cada copo.
+
+      Trabalhamos com ingredientes selecionados e buscamos sempre oferecer produtos
+      frescos, saborosos e preparados com muito cuidado. Aqui, cada cliente tem a
+      liberdade de montar o seu açaí do jeito que mais gosta, escolhendo entre
+      diversas opções de acompanhamentos e combinações irresistíveis.
+
+      Nosso compromisso é unir qualidade, bom atendimento e um ambiente acolhedor,
+      para que cada visita seja especial. Seja para um encontro com amigos,
+      um pós-treino, um momento em família ou simplesmente para matar a vontade
+      de um doce geladinho, estamos sempre prontos para receber você com muito carinho.
+
+      Acreditamos que o verdadeiro sabor do açaí vai além do produto:
+      ele está na experiência, na satisfação e nos bons momentos compartilhados.
+      Por isso, buscamos diariamente oferecer o melhor para quem escolhe fazer
+      parte da nossa história.
+    </p>
+
+  </section>
+  
+    <div class="carousel-container">
+
+    <!-- Slide 1 -->
+    <div class="slide fade">
+        <img src="img/banner2.png" alt="Promoção 1">
+       
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="slide fade">
+        <img src="img/banner3.png" alt="Promoção 2">
+   
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="slide fade">
+        <img src="img/banner5.png" alt="Promoção 3" >
+       
+    </div>
+
+    <!-- Botões de navegação -->
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+
+</div>
+
+<!-- Pontos indicativos -->
+<div class="dots-container">
+    <span class="dot" onclick="currentSlide(1)"></span>
+    <span class="dot" onclick="currentSlide(2)"></span>
+    <span class="dot" onclick="currentSlide(3)"></span>
+</div>
+
+<!-- Script no final do body, depois do HTML carregar -->
+<script src="js/carosel.js"></script>
+  
+
+  <!-- PRODUTOS -->
+  <section class="produtos" id="servicos">
+
+    <h2>Produtos / Serviços</h2>
+
+    <p>
+      Produtos:
+      Açaí tradicional (300ml, 500ml, 700ml e 1L),
+      Açaí zero açúcar 16,90,
+      Açaí com banana 22,00,
+      Açaí com morango 21,50,
+      Açaí com creme de ninho 21,90,
+      Açaí com creme de amendoim 23,00
+      e Copo kids 20,00.
+    </p>
+
+    <p>
+      Acompanhamentos:
+      Granola,
+      Leite condensado,
+      Leite em pó,
+      Paçoca,
+      Confetes,
+      Calda de chocolate,
+      Calda de morango,
+      Banana,
+      Morango
+      e Kiwi.
+    </p>
+
+    <p>
+      Cremes e adicionais:
+      Creme de ninho +3,50,
+      Creme de cupuaçu +3,00,
+      Creme de maracujá +3,00
+      e Sorvete 3,00.
+    </p>
+
+    <p>
+      Serviços:
+      Montagem personalizada do açaí,
+      Delivery,
+      Retirada no local,
+      Combos promocionais,
+      Programa de fidelidade,
+      Encomendas para eventos
+      e Cartão presente.
+    </p>
+
+  </section>
+
+  <!-- HORÁRIO -->
+  <section class="horario">
+
+    <h2>Horário de Funcionamento/Endereço</h2>
+
+    <p>Segunda à sábado — 8h às 19h</p>
+
+    <p>
+      Rua das Palmeiras, 247 – Loja 03<br>
+      Bairro Jardim Tropical<br>
+      São Paulo – SP
+    </p>
+
+  </section>
+
+  <!-- CONTATO -->
+  <footer class="contato" id="contato">
+
+    <h2>Contato</h2>
+
+    <p>Email: açaiprimeoficial@gmail.com</p>
+
+    <p>Telefone: (11) 97252-2154</p>
+
+  </footer>
+
+  <!-- SCRIPT MENU MOBILE -->
+  <script>
+    const mobileMenu = document.getElementById('mobile-menu');
+    const navList = document.getElementById('nav-list');
+
+    mobileMenu.addEventListener('click', () => {
+      navList.classList.toggle('active');
+      mobileMenu.classList.toggle('is-active');
+    });
+  </script>
+
+</body>
+</html>
